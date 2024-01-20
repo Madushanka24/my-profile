@@ -1,2 +1,4 @@
 .idea
 my-profile.iml
+config.bat
+node_modules
